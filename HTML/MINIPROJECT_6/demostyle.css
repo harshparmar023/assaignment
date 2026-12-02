@@ -1,0 +1,90 @@
+/* ===== Base ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #212529;
+}
+
+section h2 {
+  font-weight: 700;
+}
+
+/* ===== Hero (background is set ONLY here) ===== */
+.hero {
+  background: linear-gradient(135deg, #0b1d3a 0%, #14315f 55%, #0d6efd 100%);
+  color: #fff;
+  padding: 90px 0;
+}
+
+.hero-tagline {
+  max-width: 640px;
+  margin: 1rem auto 1.5rem;
+  color: #dbe6f5;
+}
+
+/* ===== Plans ===== */
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 1rem;
+}
+
+.perks li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.perks li:last-child {
+  border-bottom: none;
+}
+
+/* ===== Timetable ===== */
+.section-alt {
+  background-color: #f1f5fb;
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;          /* columns share the width, so no overflow */
+  border-collapse: collapse;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+th,
+td {
+  border: 1px solid #14315f;
+  padding: 10px 12px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+th {
+  background-color: #0d6efd;    /* coloured header row */
+  color: #fff;
+}
+
+/* ===== Enquiry ===== */
+form {
+  background-color: #fff;
+}
+
+/* ===== Small screens (phones, 360px) ===== */
+@media (max-width: 576px) {
+  .hero {
+    padding: 60px 0;
+  }
+
+  table {
+    font-size: 12px;            /* smaller font so 4 columns fit in 360px */
+  }
+
+  th,
+  td {
+    padding: 6px 3px;
+  }
+}
